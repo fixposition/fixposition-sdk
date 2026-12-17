@@ -280,15 +280,15 @@ CamStreamImpl::~CamStreamImpl()
 //     \r\n
 //     --randomword\r\n
 //     Content-type: video/hevc\r\n
-//     X-Fp-Meta: ts=1783589420.070595; dt=0.005174; seq=236159; fmt=H265_NAL; frm=P_FRAME; width=1024; height=768;
-//     hstride=0; vstride=0; planes=1\r\n Content-length: 23120\r\n
+//     X-Fp-Meta: ts=1783589420070595021; dt=5174000; seq=236159; fmt=H265_NAL; frm=P_FRAME; width=1024; height=768; hstride=0; vstride=0; planes=1\r\n
+//     Content-length: 23120\r\n
 //     \r\n
 //     <23120 bytes of raw H265 data>\r\n
 //     \r\n
 //     --randomword\r\n
 //     Content-type: video/hevc\r\n
-//     X-Fp-Meta: ts=1783589420.110603; dt=0.005174; seq=236160; fmt=H265_NAL; frm=I_FRAME; width=1024; height=768;
-//     hstride=0; vstride=0; planes=1\r\n Content-length: 107751\r\n
+//     X-Fp-Meta: ts=1783589420110603148; dt=5174000; seq=236160; fmt=H265_NAL; frm=I_FRAME; width=1024; height=768; hstride=0; vstride=0; planes=1\r\n
+//     Content-length: 107751\r\n
 //     \r\n
 //     <107751 bytes of raw H265 data>\r\n
 //     \r\n
@@ -444,8 +444,8 @@ bool CamStreamImpl::NextFrame(CamData& data)
 {
     // --randomword\r\n
     // Content-type: video/hevc\r\n
-    // X-Fp-Meta: ts=1783589420.070595; dt=0.005174; seq=236159; fmt=H265_NAL; frm=P_FRAME; width=1024; height=768;
-    // hstride=0; vstride=0; planes=1\r\n Content-length: 23120\r\n
+    // X-Fp-Meta: ts=1783589420070595021; dt=5174000; seq=236159; fmt=H265_NAL; frm=P_FRAME; width=1024; height=768; hstride=0; vstride=0; planes=1\r\n
+    // Content-length: 23120\r\n
     // \r\n
     // <23120 bytes of raw H265 data>\r\n
     // \r\n
