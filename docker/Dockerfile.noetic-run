@@ -16,6 +16,9 @@ LABEL org.opencontainers.image.source=https://github.com/fixposition
 # Variables used in our Docker build and CI scripts
 ENV FPSDK_IMAGE=noetic-run
 
+# Remove broken apt source, see Dockerfile.noetic-base. Needed until the noetic-base image on ghcr.io has this fix.
+RUN rm -f /etc/apt/sources.list.d/ros1-snapshots.list
+
 # Install useful stuff
 COPY docker/scripts/install_apt_run.sh /tmp
 RUN /tmp/install_apt_run.sh && rm -f /tmp/install_apt_run.sh
